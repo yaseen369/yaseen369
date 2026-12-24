@@ -35,14 +35,14 @@ class Yaseen:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/yaseen369/Recrify">Recrify</a></h4>
+      <h4>🤖 <a href="https://github.com/yaseen369/Recrify">Recrify</a> · <a href="https://recrify.pages.dev">live</a></h4>
       AI hiring tool that scores resumes with an LLM, runs live AI interviews and ranks candidates for HR. My graduation project.
       <br><br>
-      <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>WebSockets</code>
+      <code>React</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>WebSockets</code> <code>Workers AI</code>
     </td>
     <td width="50%" valign="top">
       <h4>💼 <a href="https://github.com/yaseen369/hiring-tracker">Hiring Tracker</a> · <a href="https://hiring-tracker.yaseen369.workers.dev">live</a></h4>
-      Free job app in English and Arabic. Searches six job sites and about 190 company career pages, ranks jobs against your CV, and writes the cover letter.
+      Free job app in English and Arabic. Searches nine job sites and about 190 company career pages, ranks jobs against your CV, and writes the cover letter.
       <br><br>
       <code>Cloudflare Workers</code> <code>Workers AI</code> <code>JavaScript</code> <code>GitHub Actions</code>
     </td>
