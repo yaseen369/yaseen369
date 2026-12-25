@@ -76,7 +76,13 @@ class Yaseen:
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <h4>🔎 <a href="https://github.com/yaseen369/apify-job-search">Job Search Actor for Apify</a></h4>
+      Hiring Tracker's job search as a paid Apify Actor. Reads about 190 company career pages on nine hiring systems plus remote boards, and returns clean, de-duplicated jobs with salary, skills and visa info, in English or Arabic.
+      <br><br>
+      <code>Node.js</code> <code>Apify SDK</code> <code>REST APIs</code> <code>Claude API</code>
+    </td>
+    <td width="50%" valign="top">
       <h4>🌐 <a href="https://yaseen369.github.io">Try them live</a></h4>
       Rank candidates, search jobs, bleep a video, run a load test and squash some bugs on my interactive portfolio.
       <br><br>
