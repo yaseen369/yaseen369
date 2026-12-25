@@ -35,10 +35,10 @@ class Yaseen:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🤖 <a href="https://github.com/yaseen369/Recrify">Recrify</a> · <a href="https://recrify.pages.dev">live</a></h4>
-      AI hiring tool in Arabic and English. It scores resumes with an LLM against must-have and weighted requirements and shows the evidence, interviews applicants by text or a natural voice, and ranks them for HR. Companies can upload CVs in bulk, with OCR for scans, and export the ranking to Excel. Job seekers get a public job board. My graduation project.
+      <h4>🤖 <a href="https://github.com/yaseen369/Recrify">Recrify</a> · <a href="https://recrify.pages.dev">live</a> · <a href="https://github.com/yaseen369/apify-job-search">Apify Actor</a></h4>
+      AI hiring tool in Arabic and English. It scores resumes with an LLM against must-have and weighted requirements and shows the evidence, interviews applicants by text or a natural voice, and ranks them for HR. Companies can upload CVs in bulk, with OCR for scans, and export the ranking to Excel. Its job search also runs as a paid Apify Actor that reads about 190 company career pages on nine hiring systems and returns clean, de-duplicated jobs with salary, skills and visa info, in English or Arabic. My graduation project.
       <br><br>
-      <code>React</code> <code>FastAPI</code> <code>Supabase Postgres</code> <code>WebSockets</code> <code>Workers AI</code> <code>Tesseract OCR</code>
+      <code>React</code> <code>FastAPI</code> <code>Supabase Postgres</code> <code>WebSockets</code> <code>Workers AI</code> <code>Tesseract OCR</code> <code>Node.js</code> <code>Apify SDK</code>
     </td>
     <td width="50%" valign="top">
       <h4>💼 <a href="https://github.com/yaseen369/hiring-tracker">Hiring Tracker</a> · <a href="https://hiring-tracker.yaseen369.workers.dev">live</a></h4>
@@ -76,12 +76,6 @@ class Yaseen:
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h4>🔎 <a href="https://github.com/yaseen369/apify-job-search">Job Search Actor for Apify</a></h4>
-      Hiring Tracker's job search as a paid Apify Actor. Reads about 190 company career pages on nine hiring systems plus remote boards, and returns clean, de-duplicated jobs with salary, skills and visa info, in English or Arabic.
-      <br><br>
-      <code>Node.js</code> <code>Apify SDK</code> <code>REST APIs</code> <code>Claude API</code>
-    </td>
     <td width="50%" valign="top">
       <h4>🌐 <a href="https://yaseen369.github.io">Try them live</a></h4>
       Rank candidates, search jobs, bleep a video, run a load test and squash some bugs on my interactive portfolio.
