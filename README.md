@@ -36,9 +36,9 @@ class Yaseen:
   <tr>
     <td width="50%" valign="top">
       <h4>🤖 <a href="https://github.com/yaseen369/Recrify">Recrify</a> · <a href="https://recrify.pages.dev">live</a></h4>
-      AI hiring tool in Arabic and English. It scores resumes with an LLM and shows the evidence, interviews applicants by text or a natural voice, and ranks them for HR. Companies get their own accounts, and job seekers get a public job board. My graduation project.
+      AI hiring tool in Arabic and English. It scores resumes with an LLM against must-have and weighted requirements and shows the evidence, interviews applicants by text or a natural voice, and ranks them for HR. Companies can upload CVs in bulk, with OCR for scans, and export the ranking to Excel. Job seekers get a public job board. My graduation project.
       <br><br>
-      <code>React</code> <code>FastAPI</code> <code>Supabase Postgres</code> <code>WebSockets</code> <code>Workers AI</code>
+      <code>React</code> <code>FastAPI</code> <code>Supabase Postgres</code> <code>WebSockets</code> <code>Workers AI</code> <code>Tesseract OCR</code>
     </td>
     <td width="50%" valign="top">
       <h4>💼 <a href="https://github.com/yaseen369/hiring-tracker">Hiring Tracker</a> · <a href="https://hiring-tracker.yaseen369.workers.dev">live</a></h4>
