@@ -13,7 +13,7 @@
 ```python
 class Yaseen:
     role       = "Software Engineer"
-    location   = "Riyadh, Saudi Arabia"
+    location   = "Cairo, Egypt"
     education  = "B.Sc. Software Engineering, Near East University (2026)"
     experience = [
         "Software Development Trainee @ Near East University IT Center (2026)",
